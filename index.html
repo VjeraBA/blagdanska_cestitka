@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta name="theme-color" content="#fff7f4">
+  <title>Blagdanska čestitka | Vjera Barbir Alavanja</title>
+  <style>
+    :root {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #50324d;
+      background: #fff7f4;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 10% 12%, #ffe0ed 0, transparent 38%),
+        radial-gradient(ellipse at 91% 76%, #fff0bd 0, transparent 40%),
+        #fff7f4;
+    }
+
+    main {
+      width: min(1120px, 100%);
+      margin: auto;
+      padding: 28px 20px 48px;
+      text-align: center;
+    }
+
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; }
+    h1 { margin: 8px 0 10px; font-size: clamp(1.8rem, 4vw, 3rem); }
+
+    .lead {
+      max-width: 680px;
+      margin: 0 auto 15px;
+      line-height: 1.65;
+    }
+
+    .hint {
+      margin: 0 0 12px;
+      color: #805c72;
+      font-size: .9rem;
+    }
+
+    .book-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 980px;
+      height: 560px;
+      margin: 0 auto;
+      perspective: 1500px;
+    }
+
+    #book-scene {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    #book-scene > .page {
+      width: 100%;
+      height: 520px;
+    }
+
+    #book-scene > div:not(.page) {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .page {
+      display: flex;
+      width: 450px;
+      height: 520px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 42px 32px;
+      overflow: hidden;
+      border: 1px solid #e8d4d0;
+      background: #fffaf7;
+      color: #50324d;
+      text-align: center;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      box-shadow: 0 12px 30px #4f2e451c;
+    }
+
+    .page.left-page { box-shadow: inset -14px 0 22px -20px #402438, 0 12px 30px #4f2e451c; }
+    .page.right-page { box-shadow: inset 14px 0 22px -20px #402438, 0 12px 30px #4f2e451c; }
+    .page.cover { color: white; background: linear-gradient(150deg, #633b71, #b65b87 58%, #e5a9b9); }
+    .page.winter { background: linear-gradient(155deg, #fffafa, #f4d9e6); }
+    .page.night { color: white; background: linear-gradient(155deg, #40305f, #95678d); }
+    .page.closing { background: linear-gradient(155deg, #fffaf7, #fff0df); }
+
+    .page h2 {
+      margin: 13px 0 6px;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+    }
+
+    .page.cover h2 { font-size: clamp(2.1rem, 4vw, 3.3rem); }
+
+    .page p {
+      max-width: 345px;
+      margin: 8px 0 14px;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .art {
+      font-size: 5rem;
+      line-height: 1.15;
+      filter: drop-shadow(0 10px 10px #5e344244);
+    }
+
+    .gold { color: #ffe7a3; }
+    .small { font-size: .84rem !important; opacity: .84; }
+    .signature { color: #9d4c78; font: italic 1.45rem Georgia, serif; }
+    .pricing { color: #81456a; font-weight: 800; }
+    .email { overflow-wrap: anywhere; color: #86416a; font-weight: 700; }
+    .night .small { color: #f9e7f5; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 999px;
+      background: #a34f79;
+      color: white;
+      font: inherit;
+      font-weight: 750;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 6px 16px #54304a33;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 9px 20px #54304a44; }
+    .night .btn { background: #ffe0a3; color: #50324d; }
+
+    .nav {
+      display: flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      margin: 10px auto 0;
+      flex-wrap: wrap;
+    }
+
+    .nav button {
+      padding: 10px 18px;
+      border: 1px solid #ad7594;
+      border-radius: 999px;
+      background: white;
+      color: #653b60;
+      font: inherit;
+      font-weight: 750;
+      cursor: pointer;
+    }
+
+    .nav button:disabled { opacity: .4; cursor: not-allowed; }
+    #status { min-width: 160px; font-weight: 700; }
+    .btn:focus-visible, .nav button:focus-visible { outline: 3px solid #d39d32; outline-offset: 4px; }
+
+    footer { margin-top: 20px; color: #805c72; font-size: .85rem; }
+
+    @media (max-width: 700px) {
+      main { padding: 22px 14px 36px; }
+      .book-wrap { height: 620px; perspective: none; }
+      #book-scene { overflow: visible; }
+      #book-scene { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+      #book-scene > .page { height: 292px; }
+      .page {
+        width: min(450px, calc(100vw - 36px));
+        height: 292px;
+        padding: 22px 20px;
+      }
+      .page h2 { font-size: 1.55rem; }
+      .page.cover h2 { font-size: 2rem; }
+      .page p { margin: 5px 0 9px; font-size: .91rem; line-height: 1.5; }
+      .art { font-size: 3rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <h1>✨ Blagdanska čestitka koja se lista ✨</h1>
+    <p class="lead">Neke čestitke čitamo, a neke otvaramo poput male knjige. Ova skriva dva blagdanska odbrojavanja i pregršt malih radosti. Okreni stranicu i zaviri! 💗</p>
+    <p class="hint">Klikni rub stranice ili koristi strelice na tipkovnici za listanje.</p>
+
+    <section class="book-wrap" id="bookWrap" aria-label="Interaktivna blagdanska knjiga">
+      <div id="book-scene" aria-live="polite">
+        <div class="page cover" id="leftPage">
+          <div class="art" aria-hidden="true">🎀</div>
+          <h2>Sretni blagdani!</h2>
+          <p>Jedna čestitka. Dvije čarobne priče.<br><span class="gold">Za Božić i novu 2027. godinu.</span></p>
+        </div>
+        <div class="page winter" id="rightPage">
+          <div class="art" aria-hidden="true">📖✨</div>
+          <h2>Otvori i otkrij…</h2>
+          <p>S lijeve strane čeka te božićna čarolija, a s desne svečano odbrojavanje do Nove godine.</p>
+          <p class="small">Pritisni gumb i zakorači u blagdansku priču.</p>
+          <button type="button" class="btn" id="openBook">🎁 Otvori čestitku</button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="nav" aria-label="Listanje čestitke">
+      <button id="prev" type="button" disabled>← Prethodna</button>
+      <span id="status" aria-live="polite">Naslovnica · 1/3</span>
+      <button id="next" type="button">Sljedeća →</button>
+    </nav>
+
+    <footer>Izradila Vjera Barbir Alavanja • Vibe Code Arts • 2026./2027.</footer>
+  </main>
+
+  <script type="module">
+    import * as THREE from "three";
+    import { CSS3DObject, CSS3DRenderer } from "three/addons/renderers/CSS3DRenderer.js";
+
+    const sceneHost = document.getElementById("book-scene");
+    const bookWrap = document.getElementById("bookWrap");
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(32, 1, 1, 3000);
+    camera.position.set(0, 0, 1450);
+
+    const renderer = new CSS3DRenderer();
+    renderer.setSize(sceneHost.clientWidth, sceneHost.clientHeight);
+    renderer.domElement.setAttribute("aria-hidden", "true");
+    sceneHost.appendChild(renderer.domElement);
+
+    const leftElement = document.getElementById("leftPage");
+    const rightElement = document.getElementById("rightPage");
+    const leftPage = new CSS3DObject(leftElement);
+    const rightPage = new CSS3DObject(rightElement);
+    leftPage.position.set(-225, 0, 0);
+    rightPage.position.set(225, 0, 0);
+    leftPage.element.classList.add("left-page");
+    rightPage.element.classList.add("right-page");
+    scene.add(leftPage, rightPage);
+
+    const pageData = [
+      {
+        left: `<div class="art" aria-hidden="true">🎄🎁</div><h2>Odbrojavanje do Božića</h2><p>24 mala prozorčića, 24 male radosti. Svaki dan donosi nježan podsjetnik na ono što blagdane čini posebnima.</p><a class="btn" href="https://vjeraba.github.io/bozicno-odbrojavanje/" target="_blank" rel="noopener noreferrer">🎄 Otvori božićni kalendar ↗</a>`,
+        right: `<div class="art" aria-hidden="true">🎆🌙</div><h2>Odbrojavanje do 2027.</h2><p>Sedam prozorčića od Božića do Silvestrova. Otvaraj ih dan po dan i dočekaj novi početak uz malo čarolije.</p><a class="btn" href="https://vjeraba.github.io/novogodisnje-odbrojavanje/" target="_blank" rel="noopener noreferrer">🎆 Otvori novogodišnji kalendar ↗</a><p class="small">Obje se aplikacije otvaraju u novoj kartici.</p>`,
+        leftClass: "winter",
+        rightClass: "night",
+        label: "Dva odbrojavanja"
+      },
+      {
+        left: `<div class="art" aria-hidden="true">💌✨</div><h2>Od srca za tebe</h2><p>Neka ti blagdani donesu mir, toplinu i vrijeme za ljude koje voliš, a 2027. puno zdravlja, hrabrosti, inspiracije i malih svakodnevnih radosti.</p><p class="signature">Vjera Barbir Alavanja 💗</p>`,
+        right: `<div class="art" aria-hidden="true">🎨💻</div><h2>Sviđa ti se ova čestitka?</h2><p>Mogu izraditi personaliziranu interaktivnu čestitku i za tebe ili te povesti kroz edukaciju na kojoj ćeš naučiti izraditi vlastitu uz pomoć AI alata.</p><p class="pricing">Izrada čestitke: 20 €<br>Edukacija: 20 €</p><a class="btn" href="mailto:vibecodearts@gmail.com?subject=Upit%20za%20blagdansku%20%C4%8Destitku%20ili%20edukaciju">✉️ Javi mi se</a><p class="small">Piši na <span class="email">vibecodearts@gmail.com</span> i navedi zanima li te izrada ili edukacija.</p>`,
+        leftClass: "winter",
+        rightClass: "closing",
+        label: "Od srca za tebe"
+      }
+    ];
+
+    const prev = document.getElementById("prev");
+    const next = document.getElementById("next");
+    const status = document.getElementById("status");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let current = 0;
+    let turning = false;
+
+    function render() {
+      renderer.render(scene, camera);
+    }
+
+    function updateSize() {
+      const width = sceneHost.clientWidth;
+      const height = sceneHost.clientHeight;
+      const mobile = window.matchMedia("(max-width: 700px)").matches;
+      camera.aspect = width / height;
+      camera.position.z = mobile ? 1750 : 1450;
+      camera.updateProjectionMatrix();
+      leftPage.position.set(mobile ? 0 : -225, mobile ? 154 : 0, 0);
+      rightPage.position.set(mobile ? 0 : 225, mobile ? -154 : 0, 0);
+      renderer.setSize(width, height);
+      render();
+    }
+
+    function makePage(className, html, sideClass) {
+      const element = document.createElement("div");
+      element.className = `page ${className} ${sideClass}`;
+      element.innerHTML = html;
+      return element;
+    }
+
+    function setSpread(index) {
+      current = index;
+      const spread = pageData[index - 1];
+      leftElement.className = `page ${spread ? spread.leftClass : "cover"} left-page`;
+      rightElement.className = `page ${spread ? spread.rightClass : "winter"} right-page`;
+      leftElement.innerHTML = spread
+        ? spread.left
+        : `<div class="art" aria-hidden="true">🎀</div><h2>Sretni blagdani!</h2><p>Jedna čestitka. Dvije čarobne priče.<br><span class="gold">Za Božić i novu 2027. godinu.</span></p>`;
+      rightElement.innerHTML = spread
+        ? spread.right
+        : `<div class="art" aria-hidden="true">📖✨</div><h2>Otvori i otkrij…</h2><p>S lijeve strane čeka te božićna čarolija, a s desne svečano odbrojavanje do Nove godine.</p><p class="small">Pritisni gumb i zakorači u blagdansku priču.</p><button type="button" class="btn" id="openBook">🎁 Otvori čestitku</button>`;
+      leftElement.classList.toggle("left-page", true);
+      rightElement.classList.toggle("right-page", true);
+      status.textContent = `${index === 0 ? "Naslovnica" : spread.label} · ${index + 1}/3`;
+      prev.disabled = index === 0 || turning;
+      next.disabled = index === pageData.length || turning;
+      render();
+      const openButton = document.getElementById("openBook");
+      if (openButton) openButton.addEventListener("click", () => turn(1));
+    }
+
+    function turn(direction) {
+      if (turning || (direction > 0 && current >= pageData.length) || (direction < 0 && current <= 0)) return;
+      if (reducedMotion.matches || window.matchMedia("(max-width: 700px)").matches) {
+        setSpread(current + direction);
+        return;
+      }
+
+      turning = true;
+      const fromIndex = current;
+      const toIndex = current + direction;
+      const page = direction > 0 ? rightElement : leftElement;
+      const destination = pageData[toIndex];
+      const backContent = direction > 0
+        ? (destination ? destination.left : "")
+        : (pageData[toIndex - 1]
+          ? pageData[toIndex - 1].right
+          : `<div class="art" aria-hidden="true">📖✨</div><h2>Otvori i otkrij…</h2><p>S lijeve strane čeka te božićna čarolija, a s desne svečano odbrojavanje do Nove godine.</p><p class="small">Pritisni gumb i zakorači u blagdansku priču.</p>`);
+      const backClass = direction > 0
+        ? (destination ? destination.leftClass : "winter")
+        : (pageData[toIndex - 1] ? pageData[toIndex - 1].rightClass : "winter");
+      const front = makePage(page.className.replace(" left-page", "").replace(" right-page", ""), page.innerHTML, "");
+      const back = makePage(backClass, backContent, "");
+
+      const leaf = document.createElement("div");
+      leaf.style.cssText = "width:450px;height:520px;";
+      const flap = document.createElement("div");
+      flap.style.cssText = `position:absolute;inset:0;width:100%;height:100%;transform-style:preserve-3d;transform-origin:${direction > 0 ? "left" : "right"} center;`;
+      front.style.cssText += ";position:absolute;inset:0;transform:translateZ(1px);";
+      back.style.cssText += ";position:absolute;inset:0;transform:rotateY(180deg) translateZ(1px);";
+      flap.append(front, back);
+      leaf.append(flap);
+      const leafObject = new CSS3DObject(leaf);
+      leafObject.position.set(direction > 0 ? 225 : -225, 0, 2);
+      flap.style.transform = "rotateY(0deg)";
+      scene.add(leafObject);
+
+      if (direction > 0) {
+        rightElement.innerHTML = destination ? destination.right : "";
+        rightElement.className = `page ${destination ? destination.rightClass : "winter"} right-page`;
+      } else {
+        leftElement.innerHTML = toIndex === 0
+          ? `<div class="art" aria-hidden="true">🎀</div><h2>Sretni blagdani!</h2><p>Jedna čestitka. Dvije čarobne priče.<br><span class="gold">Za Božić i novu 2027. godinu.</span></p>`
+          : pageData[toIndex - 1].left;
+        leftElement.className = `page ${toIndex === 0 ? "cover" : pageData[toIndex - 1].leftClass} left-page`;
+      }
+      render();
+
+      requestAnimationFrame(() => {
+        flap.style.transition = "transform 900ms cubic-bezier(.22,.72,.24,1)";
+        flap.style.transform = `rotateY(${direction > 0 ? -180 : 180}deg)`;
+      });
+
+      window.setTimeout(() => {
+        scene.remove(leafObject);
+        leaf.remove();
+        turning = false;
+        setSpread(toIndex);
+      }, 940);
+      status.textContent = `${direction > 0 ? "Listamo…" : "Vraćamo stranicu…"} · ${fromIndex + 1}/3`;
+      prev.disabled = true;
+      next.disabled = true;
+    }
+
+    prev.addEventListener("click", () => turn(-1));
+    next.addEventListener("click", () => turn(1));
+    document.addEventListener("keydown", event => {
+      if (event.key === "ArrowRight") turn(1);
+      if (event.key === "ArrowLeft") turn(-1);
+    });
+    window.addEventListener("resize", updateSize);
+    setSpread(0);
+    updateSize();
+  </script>
+</body>
+</html>
